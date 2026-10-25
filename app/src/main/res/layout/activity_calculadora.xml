@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Calculadora"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#4935A5"
+        android:layout_marginBottom="40dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Operando A:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#171735"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editOperandoA"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Digite um número"
+        android:inputType="numberDecimal|numberSigned"
+        android:padding="16dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Operando B:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#171735"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editOperandoB"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Digite um número"
+        android:inputType="numberDecimal|numberSigned"
+        android:padding="16dp"
+        android:background="@drawable/bg_input"
+        android:layout_marginBottom="32dp"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="32dp">
+
+        <Button
+            android:id="@+id/btnSomar"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="4dp"
+            android:text="+"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:enabled="false"
+            android:backgroundTint="#4935A5"/>
+
+        <Button
+            android:id="@+id/btnSubtrair"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="4dp"
+            android:text="−"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:enabled="false"
+            android:backgroundTint="#4935A5"/>
+
+        <Button
+            android:id="@+id/btnMultiplicar"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="4dp"
+            android:text="×"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:enabled="false"
+            android:backgroundTint="#4935A5"/>
+
+        <Button
+            android:id="@+id/btnDividir"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="4dp"
+            android:text="÷"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:enabled="false"
+            android:backgroundTint="#4935A5"/>
+
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resultado:"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#171735"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="-"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#171735"
+        android:gravity="center"
+        android:background="@drawable/bg_resultado"/>
+
+    <Button
+        android:id="@+id/btnCompartilhar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Compartilhar"
+        android:textSize="18sp"
+        android:textAllCaps="false"
+        android:visibility="gone"
+        android:backgroundTint="#4935A5"
+        android:layout_marginTop="32dp"/>
+
+</LinearLayout>
